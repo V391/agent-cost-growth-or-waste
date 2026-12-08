@@ -11,27 +11,21 @@ growth or waste. I wrote the [spec](SPEC.md) before any code. The ledger is plai
 Postgres.
 
 ```mermaid
-flowchart LR
-    subgraph BUILT["How it is built"]
-        direction TB
-        A["CareerCRM priced actions<br/>575 priced actions, 14 Aug to 7 Dec<br/>drafts, resume scores, tailoring,<br/>people search, contact lookups"]
-        B["Strip personal data<br/>salted hashes for users and roles<br/>no emails, prompts or text"]
-        C{"Give every dollar<br/>one class"}
-        A --> B --> C
+flowchart TB
+    subgraph BUILT["HOW IT IS BUILT"]
+        direction LR
+        A["<b>CareerCRM's priced agent actions</b><br/>575 actions, 14 Aug to 7 Dec 2026"] --> B["<b>Strip personal data</b><br/>hashed ids, no emails or text"] --> C["<b>Give every dollar one class</b><br/>internal, no output, rework, delivered"] --> W["<b>Check every week</b><br/>was the rise in spend growth or waste?"]
     end
-    subgraph FOUND["What it found"]
-        direction TB
-        D["Internal and test accounts<br/>68% of spend"]
-        E["Delivered to real users<br/>29% of spend<br/>median $0.09 to serve one role"]
-        F["Repeats and failed calls<br/>3% of spend"]
-        G["Weekly check, 3 weeks in a row: WASTE<br/>weekly spend went from $0.05 to $3.14<br/>85% of the rise was not delivered work"]
-        H["Estimates ran 4x over actual cost<br/>drafts and tailored resumes about 10x"]
+    subgraph FOUND["WHAT IT FOUND"]
+        direction LR
+        D["<b>68%</b> of spend<br/>internal and test accounts"]
+        E["<b>29%</b> of spend<br/>delivered to real users<br/>median $0.09 per role"]
+        F["<b>3%</b> of spend<br/>repeats and failed calls"]
     end
-    C --> D
-    C --> E
-    C --> F
-    D --> G
-    E --> G
+    G["<b>16 to 30 Nov: WASTE, 3 weeks in a row</b><br/>weekly spend went from $0.05 to $3.14<br/>85% of the rise was not delivered work"]
+    H["<b>Estimates ran 4x over actual cost</b><br/>about 10x for drafts and tailored resumes"]
+    C --> FOUND
+    W --> G
     C --> H
 ```
 
