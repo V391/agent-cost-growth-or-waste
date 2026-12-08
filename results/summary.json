@@ -1,0 +1,75 @@
+{
+  "period": "2026-08-14 to 2026-12-07",
+  "events": 575,
+  "unmeasured_events": 7,
+  "measured_spend_usd": 7.6026,
+  "spend_share_pct": {
+    "delivered": 29,
+    "internal": 68,
+    "rework": 2,
+    "no_output": 1
+  },
+  "estimate_to_actual_ratio_overall": 4,
+  "outside_role_tasks": 19,
+  "outside_cost_per_role_task_median_usd": 0.0853,
+  "weeks": 17,
+  "verdict_counts": {
+    "flat": 7,
+    "waste": 5,
+    "down": 3,
+    "growth": 2
+  },
+  "waste_weeks": [
+    {
+      "week": "2026-09-14",
+      "spend_usd": 0.0952,
+      "spend_change_usd": 0.0864,
+      "other_part_usd": 0.0864,
+      "driver": "internal / resume_score"
+    },
+    {
+      "week": "2026-10-19",
+      "spend_usd": 0.8024,
+      "spend_change_usd": 0.4079,
+      "other_part_usd": 0.77,
+      "driver": "internal / resume_score"
+    },
+    {
+      "week": "2026-11-16",
+      "spend_usd": 0.3872,
+      "spend_change_usd": 0.3382,
+      "other_part_usd": 0.3382,
+      "driver": "internal / referral_path"
+    },
+    {
+      "week": "2026-11-23",
+      "spend_usd": 1.4979,
+      "spend_change_usd": 1.1107,
+      "other_part_usd": 0.803,
+      "driver": "internal / draft_generation"
+    },
+    {
+      "week": "2026-11-30",
+      "spend_usd": 3.1373,
+      "spend_change_usd": 1.6394,
+      "other_part_usd": 1.4705,
+      "driver": "internal / referral_path"
+    }
+  ],
+  "longest_waste_run": {
+    "from_week": "2026-11-16",
+    "to_week": "2026-11-30",
+    "weeks": 3,
+    "weekly_spend_before_usd": 0.049,
+    "weekly_spend_at_end_usd": 3.1373,
+    "rise_usd": 3.0883,
+    "not_delivered_share_of_rise_pct": 85
+  },
+  "last_week_is_partial": true,
+  "biggest_rise": {
+    "week": "2026-11-30",
+    "driver": "internal / referral_path",
+    "rise_usd": 0.9681,
+    "verdict": "waste"
+  }
+}

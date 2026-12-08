@@ -1,0 +1,19 @@
+{
+  "name": "agent-cost-growth-or-waste",
+  "version": "1.0.0",
+  "description": "Growth or waste: a spec-first cost-per-task ledger for a production agent pipeline",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "ledger": "node src/run.ts",
+    "test": "node --test tests/ledger.test.ts",
+    "all": "node src/run.ts && node --test tests/ledger.test.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.2"
+  }
+}

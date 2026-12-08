@@ -1,0 +1,8 @@
+action,delivered_units,events,spend_usd,cost_per_delivered_unit_usd,estimate_to_actual_ratio
+referral_path,17,99,2.9573,0.0436,2.48
+resume_score,30,125,1.7692,0.0339,1.18
+draft_generation,28,223,1.1943,0.0065,9.78
+people_search,4,29,0.8434,0.0388,
+tailored_resume,11,52,0.5657,0.0102,10.18
+contact_reveal,0,42,0.2695,,1.00
+notes_image_read,0,5,0.0032,,3.13
