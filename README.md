@@ -11,22 +11,15 @@ growth or waste. I wrote the [spec](SPEC.md) before any code. The ledger is plai
 Postgres.
 
 ```mermaid
-flowchart TB
-    subgraph BUILT["HOW IT IS BUILT"]
-        direction LR
-        A["<b>CareerCRM's priced agent actions</b><br/>575 actions, 14 Aug to 7 Dec 2026"] --> B["<b>Strip personal data</b><br/>hashed ids, no emails or text"] --> C["<b>Give every dollar one class</b><br/>internal, no output, rework, delivered"] --> W["<b>Check every week</b><br/>was the rise in spend growth or waste?"]
-    end
-    subgraph FOUND["WHAT IT FOUND"]
-        direction LR
-        D["<b>68%</b> of spend<br/>internal and test accounts"]
-        E["<b>29%</b> of spend<br/>delivered to real users<br/>median $0.09 per role"]
-        F["<b>3%</b> of spend<br/>repeats and failed calls"]
-    end
-    G["<b>16 to 30 Nov: WASTE, 3 weeks in a row</b><br/>weekly spend went from $0.05 to $3.14<br/>85% of the rise was not delivered work"]
-    H["<b>Estimates ran 4x over actual cost</b><br/>about 10x for drafts and tailored resumes"]
-    C --> FOUND
-    W --> G
-    C --> H
+flowchart LR
+    A["<b>575 priced agent actions</b><br/>CareerCRM, 14 Aug to 7 Dec"] -- "personal data stripped" --> C{"<b>Every dollar<br/>gets one class</b>"}
+    C --> D["<b>68%</b> internal and test accounts"]
+    C --> E["<b>29%</b> delivered to real users<br/>median $0.09 per role"]
+    C --> F["<b>3%</b> repeats and failed calls"]
+    D --> G["<b>Weekly check</b><br/>16 to 30 Nov: <b>WASTE</b><br/>weekly spend $0.05 to $3.14<br/>85% of the rise not delivered"]
+    E --> G
+    F --> G
+    A -- "estimate vs actual" --> H["<b>Estimates 4x actual cost</b><br/>about 10x for drafts<br/>and tailored resumes"]
 ```
 
 ## What it found
